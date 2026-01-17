@@ -1,0 +1,7 @@
+/api/campus
+/api/courses/{term}/{subject}
+/api/schools/{term}
+/api/search/{term}
+/api/terms
+/generateSchedule/{term}
+/stat
